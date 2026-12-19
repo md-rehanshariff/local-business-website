@@ -1,0 +1,3 @@
+- [index.html](index.html) — Modern responsive website structure
+- [style.css](style.css) - Complete styling with responsive design
+- [script.js](script.js) — Interactive functionality
